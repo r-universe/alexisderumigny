@@ -23,3 +23,6 @@
 [submodule "PCBN"]
 	path = PCBN
 	url = https://github.com/alexisderumigny/pcbn
+[submodule "UniversalShrink"]
+	path = UniversalShrink
+	url = https://github.com/alexisderumigny/universalshrink
